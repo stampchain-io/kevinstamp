@@ -1,0 +1,6 @@
+{
+  "projectSettings": {
+    "description": "Project-specific Claude Code settings",
+    "inheritWorkspaceAgents": true
+  }
+}
